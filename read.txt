@@ -1,0 +1,6 @@
+打开执行UI
+conda activate money 
+执行
+tradingagents   
+或
+python -m cli.main 
